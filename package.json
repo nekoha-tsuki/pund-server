@@ -1,0 +1,13 @@
+{
+  "name": "pund-project",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "concurrently \"npm run dev --workspace=@pund/backend\" \"npm run dev --workspace=@pund/frontend\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
